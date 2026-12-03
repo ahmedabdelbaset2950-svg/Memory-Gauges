@@ -269,6 +269,7 @@ def add_group():
 
 @information.route("/row/<int:row_id>/update", methods=["POST"])
 @login_required
+@admin_required
 def update_row(row_id):
 
     row = InformationRow.query.get_or_404(row_id)
